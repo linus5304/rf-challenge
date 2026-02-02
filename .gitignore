@@ -4,6 +4,18 @@ logs
 backup
 *test*.pickle
 
+# Model weights
+*.h5
+*.pt
+*.pth
+*.ckpt
+*.keras
+checkpoints/
+
+# Large files
+*.zip
+*.pdf
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
