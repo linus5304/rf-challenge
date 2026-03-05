@@ -1,7 +1,12 @@
-dataset
-batch_script
-logs
-backup
+# OS files
+.DS_Store
+Thumbs.db
+
+# Data and large files
+dataset/
+batch_script/
+logs/
+backup/
 *test*.pickle
 
 # Model weights
